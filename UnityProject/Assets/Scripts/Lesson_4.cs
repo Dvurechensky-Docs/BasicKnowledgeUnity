@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 07 декабря 2026 11:49:21
- * Version: 1.0.477
+ * Last Updated: 08 декабря 2026 11:22:48
+ * Version: 1.0.478
  */
 
 using UnityEngine;
